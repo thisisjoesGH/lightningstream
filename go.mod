@@ -5,7 +5,7 @@ go 1.24.0
 require (
 	github.com/CrowdStrike/csproto v0.35.0
 	github.com/PowerDNS/lmdb-go v1.9.3
-	github.com/PowerDNS/simpleblob v0.3.2
+	github.com/thisisjoesGH/simpleblob v0.3.2-sigv2
 	github.com/bufbuild/buf v1.61.0
 	github.com/c2h5oh/datasize v0.0.0-20231215233829-aa82cc1e6500
 	github.com/gogo/protobuf v1.3.2
